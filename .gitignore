@@ -1,0 +1,11 @@
+# Maven build output
+target/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Local secrets
+.env
